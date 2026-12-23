@@ -20,7 +20,7 @@ $${\color{#4f6f86}"\space YOU \space CAN \space EMPTY \space MY \space ARTERIES 
 <h5/>
 
 <h5/>
-<h5 align="center"> Aro / Ace !<h5/>
+<h5 align="center"> Aro / Ace ! Don't make weird comments towards my alters, I'll be very quick with genuinely tearing you apart. uhh soon i'll update this with a list of my alters and shi idk<h5/>
 
 <h5 align="center">
 <img src="https://64.media.tumblr.com/d375cd1384822242369b8e454f34d39b/f6c16e4551d21c04-38/s2048x3072/694d95674d8ab641234e728ba1ac8e40b4bbdeaf.pnj"/>
